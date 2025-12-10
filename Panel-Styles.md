@@ -1,1 +1,0 @@
-panel styles info here
